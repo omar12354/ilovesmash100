@@ -725,6 +725,18 @@ label.f{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-b
 .ph-box img{max-width:100%;max-height:90dvh;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.6);transform:scale(.94);transition:transform .3s}
 .ph-box.show img{transform:none}
 @media (max-width:760px){.stand-grid{grid-template-columns:1fr;gap:30px}.ph{padding:8px 8px 10px}.ph-tag{font-size:16px;right:-4px}.ph2 .ph-tag{left:-4px}}
+/* Events and delivery announcement */
+.delivery-soon{display:inline-flex;align-items:center;margin-top:18px;padding:7px 13px;border-radius:99px;background:var(--cheese);color:var(--ink);font-weight:900;font-size:14px}
+.smash-events{scroll-margin-top:92px;padding:clamp(48px,8vw,96px) 0;background:radial-gradient(ellipse at 90% 15%,var(--navy-3),var(--navy) 62%)}
+.smash-events-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(24px,5vw,64px);align-items:center}
+.smash-events h2{font-size:clamp(28px,4vw,48px);line-height:1.13}
+.smash-events h2 em{color:var(--cheese);font-style:normal}
+.smash-events-copy p{margin:16px 0 22px;max-width:38ch;color:var(--cream)}
+.smash-events-media{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr);gap:12px;align-items:center}
+.smash-events-media img,.smash-events-media video{display:block;width:100%;height:auto;border-radius:var(--radius);background:var(--ink)}
+.smash-events-media video{aspect-ratio:9/16}
+.smash-events-media figcaption{margin-bottom:8px;font-weight:800;font-size:14px;color:var(--cream)}
+@media(max-width:720px){.smash-events-grid{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "@id": "https://www.ilovesmash.nl/#restaurant", "name": "I Love Smash Burger", "alternateName": ["I Love Smash", "ilovesmash", "I Love Smash Burger Amsterdam"], "url": "https://www.ilovesmash.nl/", "image": "https://www.ilovesmash.nl/og-image.jpg", "logo": "https://www.ilovesmash.nl/logo/i-love-smash-burger-logo.png", "description": "Smash burgers met een krokant randje bij World of Flavours, naast de Johan Cruijff ArenA in Amsterdam. Bestel online en haal op.", "servesCuisine": ["Burgers", "Smash burgers", "Street food"], "priceRange": "€", "address": {"@type": "PostalAddress", "streetAddress": "Johan Cruijff Boulevard 300", "postalCode": "1101 DS", "addressLocality": "Amsterdam", "addressCountry": "NL"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "12:00", "closes": "22:00"}], "hasMenu": "https://www.ilovesmash.nl/#menu", "acceptsReservations": false, "sameAs": ["https://www.instagram.com/i_love_smash_burger/", "https://www.tiktok.com/@ilovesmashburger"], "potentialAction": {"@type": "OrderAction", "target": "https://www.ilovesmash.nl/#menu", "deliveryMethod": "http://purl.org/goodrelations/v1#DeliveryModePickUp"}, "legalName": "I Love Smash", "telephone": "+31643125660", "vatID": "NL004242843B88", "identifier": {"@type": "PropertyValue", "propertyID": "KvK", "value": "86411217"}}</script>
 </head>
@@ -741,6 +753,7 @@ label.f{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-b
       <a href="#menu" data-i18n="nav_menu">Menu</a>
       <a href="#reviews" data-i18n="nav_rev">Reviews</a>
       <a href="#how" data-i18n="nav_how">De Smash</a>
+      <a href="#events">Events</a>
       <a href="#visit" data-i18n="nav_visit">Afhalen</a>
       <div class="lang m-lang" role="group" aria-label="Taal / Language"><button class="on" data-lang="nl">NL</button><button data-lang="en">EN</button></div>
     </nav>
@@ -781,6 +794,7 @@ label.f{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-b
         <a class="btn" href="#menu" data-i18n="order_now">Bestel nu</a>
         <a class="btn ghost" href="#visit" data-i18n="check_zone">Waar halen?</a>
       </div>
+      <p class="delivery-soon" data-i18n="delivery_soon">Binnenkort ook thuisbezorgd</p>
       <div class="perks">
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-i18n="perk2">Afhalen in ±15 min</span></span>
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="perk3">Online of bij afhalen betalen</span></span>
@@ -924,6 +938,26 @@ label.f{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-b
 <div class="ams-sky alt" role="img" aria-label="Amsterdamse grachtenpanden en de Schiphol-toren"><svg class="sky-plane" viewBox="0 0 120 40" aria-hidden="true"><g transform="translate(120 0) scale(-1 1)"><path fill="#fff" d="M6 22c0-3 4-5 10-5h62l18-14h9l-9 14h12c6 0 10 2 10 5s-4 5-10 5H96l9 12h-9L78 27H16c-6 0-10-2-10-5z"/><path fill="#00a1de" d="M8 22c0-1.6 3-3 8-3h86c5 0 8 1.4 8 3z" opacity=".9"/><g fill="#0b1a4a"><circle cx="30" cy="20" r="1.6"/><circle cx="37" cy="20" r="1.6"/><circle cx="44" cy="20" r="1.6"/><circle cx="51" cy="20" r="1.6"/><circle cx="58" cy="20" r="1.6"/><circle cx="65" cy="20" r="1.6"/></g><path fill="#fff" d="M44 25h22l-14 12h-7z" opacity=".95"/><path fill="#E3262F" d="M100 3h5l-6 10h-6z"/></g></svg></div>
 
 <!-- SOCIAL -->
+<section class="smash-events" id="events" aria-labelledby="events-title">
+  <div class="wrap smash-events-grid">
+    <div class="smash-events-copy">
+      <h2 class="display" id="events-title" data-i18n="events_h">I Love Smash <em>Events</em></h2>
+      <p data-i18n="events_p">Een verjaardag, bedrijfsfeest of festival op de planning? Wij brengen onze smashburgers naar jouw event en bakken ze ter plekke, vers van de plaat.</p>
+      <a class="btn" href="https://www.instagram.com/i_love_smash_burger/" target="_blank" rel="noopener" data-i18n="events_cta">Vraag naar de mogelijkheden</a>
+    </div>
+    <div class="smash-events-media">
+      <img src="assets/smash-events-poster.webp" width="960" height="1051" loading="lazy" decoding="async" alt="I Love Smash Burger Events">
+      <figure>
+        <figcaption id="events-video-label" data-i18n="events_video">Bekijk de eventvideo</figcaption>
+        <video aria-labelledby="events-video-label" controls playsinline preload="none" poster="assets/smash-events-video-cover.webp" width="576" height="1024">
+          <source src="assets/smash-events.mp4" type="video/mp4">
+          <a href="assets/smash-events.mp4" data-i18n="events_video">Bekijk de eventvideo</a>
+        </video>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <section class="social">
   <div class="wrap">
     <h2 class="display reveal">@i_love_<span>smash</span>_burger</h2>
@@ -1161,6 +1195,7 @@ const T={
   visit_p:"Bestel online, kies je afhaaltijd en haal je bestelling op bij onze stand in World of Flavours aan de Johan Cruijff Boulevard, naast de ArenA.",how_h:"Zo werkt het",how_list:"<li>Bestel online en kies je afhaaltijd</li><li>Betaal online of bij het ophalen</li><li>Haal op met je bestelnummer</li>",
   zone_label:"Check je postcode",check:"Check",route:"Route naar afhaalpunt",zones_h:"Bezorgkosten",hours:"Openingstijden",addr:"Afhaaladres",
   free_from:"Gratis bezorging vanaf",min_order:"Minimum bestelbedrag",
+  delivery_soon:"Binnenkort ook thuisbezorgd",events_h:"I Love Smash <em>Events</em>",events_p:"Een verjaardag, bedrijfsfeest of festival op de planning? Wij brengen onze smashburgers naar jouw event en bakken ze ter plekke, vers van de plaat.",events_cta:"Vraag naar de mogelijkheden",events_video:"Bekijk de eventvideo",
   social_p:"Big flavour. Juicy bites. Tag ons in je smash-moment.",foot_p:"Street food concept uit Amsterdam. Smaak, kwaliteit en comfort food met een eigen twist.",
   foot_nav:"Navigatie",vat:"Btw",demo:"Concept-website · demo",add:"Bestel",view_cart:"Bekijk mandje",
   open:"Nu open · tot 22:00",closed_later:"Gesloten · bestel vooruit vanaf 12:00",
@@ -1197,7 +1232,7 @@ const T={
   new_order:"Nieuwe bestelling",items:"items",bollard:"Amsterdammertjes op straat, Amsterdammetjes op je bord",stand_kicker:"Kom langs",stand_h2:"Onze <em>stand</em>",stand_p:"Vers van de plaat bij World of Flavours, Johan Cruijff Boulevard. Zie je de rode container? Dan ben je er.",stand_tag1:"Order here!",stand_tag2:"Tot zo! 👍",menu_lbl:"Combo",with:"met",
   zone_ok:"Top! We bezorgen bij jou: {zone} · {fee} · ±{eta} min",zone_bad:"Op deze postcode bezorgen we nog niet — afhalen kan altijd.",zone_inv:"Vul een geldige postcode in, bijv. 1101 DS"
  },
- en:{nav_best:"Bestsellers",nav_menu:"Menu",nav_rev:"Reviews",nav_how:"The Smash",nav_visit:"Pickup",cart:"Cart",order_now:"Order now",check_zone:"Where to pick up?",
+ en:{delivery_soon:"Home delivery coming soon",events_h:"I Love Smash <em>Events</em>",events_p:"Planning a birthday, company party or festival? We bring our smash burgers to your event and cook them fresh on the griddle, right there.",events_cta:"Ask us about your event",events_video:"Watch the event video",nav_best:"Bestsellers",nav_menu:"Menu",nav_rev:"Reviews",nav_how:"The Smash",nav_visit:"Pickup",cart:"Cart",order_now:"Order now",check_zone:"Where to pick up?",
   new_online:"New: order directly online",perk2:"Pickup in ±15 min",perk3:"Pay online or at pickup",
   h1a:"Smash",h1b:"Burgers.",h1c:"Amsterdam",h1d:"Flavour.",hero_script:"From Amsterdam, with love",
   hero_lead:"Smash burgers with a perfectly crispy edge, juicy beef and sauces you won't forget. Order online and pick it up fresh and crispy at World of Flavours.",
