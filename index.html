@@ -725,6 +725,45 @@ label.f{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-b
 .ph-box img{max-width:100%;max-height:90dvh;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.6);transform:scale(.94);transition:transform .3s}
 .ph-box.show img{transform:none}
 @media (max-width:760px){.stand-grid{grid-template-columns:1fr;gap:30px}.ph{padding:8px 8px 10px}.ph-tag{font-size:16px;right:-4px}.ph2 .ph-tag{left:-4px}}
+
+/* ===== I Love Smash Events (in place of the hero skyline) ===== */
+.hero{padding-bottom:56px!important}
+.hero .skyline,.hero .mill{display:none}
+.smash-events{position:relative;padding:8px 0 64px;background:linear-gradient(180deg,#0154e4 0%,#0148c8 100%)}
+.ev-panel{display:grid;grid-template-columns:minmax(0,1.1fr) auto;gap:clamp(22px,4vw,48px);align-items:center;background:#0b1a4a;border:3px solid var(--cheese);border-radius:28px;padding:clamp(22px,3.4vw,40px);box-shadow:10px 10px 0 #060f33;width:min(1140px,calc(100% - 40px));margin-inline:auto}
+.ev-kicker{display:inline-block;font-family:var(--marker);color:var(--cheese);font-size:20px;transform:rotate(-2deg);margin-bottom:6px}
+.ev-title{font-family:"Luckiest Guy","Bowlby One",Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.02em;line-height:1;font-size:clamp(38px,5vw,62px);color:#fff;-webkit-text-stroke:.1em var(--red);paint-order:stroke fill;text-shadow:.05em .06em 0 #060f33;transform:rotate(-1.5deg);transform-origin:left center}
+.ev-title em{font-style:normal;color:var(--cheese)}
+.ev-copy p{color:#e6efff;font-size:17px;line-height:1.55;margin:16px 0 24px;max-width:44ch}
+.ev-btn{background:var(--cheese)!important;border-color:var(--cheese)!important;color:#0b1640!important;box-shadow:0 5px 0 #b07f00!important}
+.ev-btn svg{flex:none}
+.ev-media{display:flex;gap:16px;align-items:center}
+.ev-video{position:relative;width:236px;flex:none;border-radius:20px;overflow:hidden;border:3px solid #fff;background:#000;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.ev-video video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:contain;background:#000}
+.ev-play{position:absolute;inset:auto 0 0 0;top:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;border:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.45));color:#fff;font-weight:900;font-size:14px;text-transform:uppercase;letter-spacing:.05em;cursor:pointer}
+.ev-play svg{width:74px;height:74px;padding:18px 16px 18px 22px;border-radius:50%;background:var(--red);box-shadow:0 0 0 6px rgba(255,255,255,.9),0 10px 24px rgba(0,0,0,.45);transition:transform .2s}
+@media (hover:hover){.ev-play:hover svg{transform:scale(1.08)}}
+.ev-play span{background:rgba(11,22,64,.85);padding:6px 12px;border-radius:99px}
+.ev-video.playing .ev-play{display:none}
+.ev-poster{width:250px;height:auto;flex:none;border-radius:16px;border:3px solid #fff;transform:rotate(2.5deg);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+/* "Binnenkort ook thuisbezorgd" next to the order buttons */
+.delivery-soon{display:inline-flex;align-items:center;gap:8px;margin:16px 0 0;padding:8px 14px;border-radius:99px;background:var(--cheese);color:#0b1640;font-weight:900;font-size:14px;box-shadow:0 4px 0 #b07f00;transform:rotate(-1deg)}
+.delivery-soon svg{flex:none}
+@media (max-width:1060px){
+  .ev-panel{grid-template-columns:1fr}
+  .ev-media{justify-content:center}
+}
+@media (max-width:640px){
+  .hero{padding-bottom:36px!important}
+  .smash-events{padding:4px 0 44px}
+  .ev-panel{width:calc(100% - 32px);padding:22px 18px 24px;border-radius:22px;box-shadow:6px 6px 0 #060f33;gap:20px}
+  .ev-title{font-size:clamp(34px,10.5vw,46px)}
+  .ev-copy p{font-size:16px;margin:12px 0 20px}
+  .ev-btn{width:100%;font-size:13px;padding:15px 14px}
+  .ev-poster{display:none}
+  .ev-video{width:min(260px,78vw)}
+  .delivery-soon{font-size:13px;margin-top:14px}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "@id": "https://www.ilovesmash.nl/#restaurant", "name": "I Love Smash Burger", "alternateName": ["I Love Smash", "ilovesmash", "I Love Smash Burger Amsterdam"], "url": "https://www.ilovesmash.nl/", "image": "https://www.ilovesmash.nl/og-image.jpg", "logo": "https://www.ilovesmash.nl/logo/i-love-smash-burger-logo.png", "description": "Smash burgers met een krokant randje bij World of Flavours, naast de Johan Cruijff ArenA in Amsterdam. Bestel online en haal op.", "servesCuisine": ["Burgers", "Smash burgers", "Street food"], "priceRange": "€", "address": {"@type": "PostalAddress", "streetAddress": "Johan Cruijff Boulevard 300", "postalCode": "1101 DS", "addressLocality": "Amsterdam", "addressCountry": "NL"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "12:00", "closes": "22:00"}], "hasMenu": "https://www.ilovesmash.nl/#menu", "acceptsReservations": false, "sameAs": ["https://www.instagram.com/i_love_smash_burger/", "https://www.tiktok.com/@ilovesmashburger"], "potentialAction": {"@type": "OrderAction", "target": "https://www.ilovesmash.nl/#menu", "deliveryMethod": "http://purl.org/goodrelations/v1#DeliveryModePickUp"}, "legalName": "I Love Smash", "telephone": "+31643125660", "vatID": "NL004242843B88", "identifier": {"@type": "PropertyValue", "propertyID": "KvK", "value": "86411217"}}</script>
 </head>
@@ -741,6 +780,7 @@ label.f{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-b
       <a href="#menu" data-i18n="nav_menu">Menu</a>
       <a href="#reviews" data-i18n="nav_rev">Reviews</a>
       <a href="#how" data-i18n="nav_how">De Smash</a>
+      <a href="#events" data-i18n="nav_events">Events</a>
       <a href="#visit" data-i18n="nav_visit">Afhalen</a>
       <div class="lang m-lang" role="group" aria-label="Taal / Language"><button class="on" data-lang="nl">NL</button><button data-lang="en">EN</button></div>
     </nav>
@@ -781,6 +821,7 @@ label.f{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-b
         <a class="btn" href="#menu" data-i18n="order_now">Bestel nu</a>
         <a class="btn ghost" href="#visit" data-i18n="check_zone">Waar halen?</a>
       </div>
+      <p class="delivery-soon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="17" r="2.5"/><circle cx="18" cy="17" r="2.5"/><path d="M8.5 17h7M4 13h6l2-5h3l3 9"/><path d="M14 8h3"/></svg><span data-i18n="delivery_soon">Binnenkort ook thuisbezorgd</span></p>
       <div class="perks">
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-i18n="perk2">Afhalen in ±15 min</span></span>
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="perk3">Online of bij afhalen betalen</span></span>
@@ -799,14 +840,27 @@ label.f{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-b
       <div class="sticker s2"><span>Johan Cruijff<br>Boulevard<small>World of Flavours</small></span></div>
     </div>
   </div>
-  <svg class="skyline" viewBox="0 0 1440 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g class="hs"><path d="M0 150 L0 63 L13 63 L13 51 L25 51 L25 39 L51 39 L51 51 L63 51 L63 63 L76 63 L76 150Z"/><rect x="36" y="57" width="3" height="10"/><path d="M78 150 L78 70 Q87.8 70 100.4 56 L100.4 36 L113.0 24 L125.6 36 L125.6 56 Q138.2 70 148 70 L148 150Z"/><rect x="112" y="64" width="3" height="10"/><path d="M150 150 L150 65 C156.2 59 163.64 45 166.12 35 C168.6 19 193.4 19 195.88 35 C198.36 45 205.8 59 212 65 L212 150Z"/><rect x="180" y="59" width="3" height="10"/><path d="M214 150 L214 47 L260.0 13 L306 47 L306 150Z"/><rect x="258" y="27" width="3" height="10"/><path d="M308 150 L308 60 Q316.68 60 327.84 46 L327.84 26 L339.0 14 L350.16 26 L350.16 46 Q361.32 60 370 60 L370 150Z"/><rect x="338" y="54" width="3" height="10"/><path d="M372 150 L372 52 L386 52 L386 40 L400 40 L400 28 L428 28 L428 40 L442 40 L442 52 L456 52 L456 150Z"/><rect x="412" y="46" width="3" height="10"/><path d="M458 150 L458 44 C465.6 38 474.72 24 477.76 14 C480.8 -2 511.2 -2 514.24 14 C517.28 24 526.4 38 534 44 L534 150Z"/><rect x="494" y="38" width="3" height="10"/><path d="M536 150 L536 52 L551 52 L551 40 L567 40 L567 28 L597 28 L597 40 L613 40 L613 52 L628 52 L628 150Z"/><rect x="580" y="46" width="3" height="10"/><path d="M630 150 L630 44 Q640.64 44 654.32 30 L654.32 10 L668.0 -2 L681.68 10 L681.68 30 Q695.36 44 706 44 L706 150Z"/><rect x="666" y="38" width="3" height="10"/><path d="M708 150 L708 57 C715.0 51 723.4 37 726.2 27 C729.0 11 757.0 11 759.8 27 C762.6 37 771.0 51 778 57 L778 150Z"/><rect x="742" y="51" width="3" height="10"/><path d="M780 150 L780 45 L815.0 11 L850 45 L850 150Z"/><rect x="814" y="25" width="3" height="10"/><path d="M852 150 L852 67 Q861.8 67 874.4 53 L874.4 33 L887.0 21 L899.6 33 L899.6 53 Q912.2 67 922 67 L922 150Z"/><rect x="886" y="61" width="3" height="10"/><path d="M924 150 L924 61 L939 61 L939 49 L955 49 L955 37 L985 37 L985 49 L1001 49 L1001 61 L1016 61 L1016 150Z"/><rect x="968" y="55" width="3" height="10"/><path d="M1018 150 L1018 43 C1024.2 37 1031.64 23 1034.12 13 C1036.6 -3 1061.4 -3 1063.88 13 C1066.36 23 1073.8 37 1080 43 L1080 150Z"/><rect x="1048" y="37" width="3" height="10"/><path d="M1082 150 L1082 42 L1092 42 L1092 30 L1103 30 L1103 18 L1123 18 L1123 30 L1134 30 L1134 42 L1144 42 L1144 150Z"/><rect x="1112" y="36" width="3" height="10"/><path d="M1146 150 L1146 66 Q1154.68 66 1165.84 52 L1165.84 32 L1177.0 20 L1188.16 32 L1188.16 52 Q1199.32 66 1208 66 L1208 150Z"/><rect x="1176" y="60" width="3" height="10"/><path d="M1210 150 L1210 68 C1216.2 62 1223.64 48 1226.12 38 C1228.6 22 1253.4 22 1255.88 38 C1258.36 48 1265.8 62 1272 68 L1272 150Z"/><rect x="1240" y="62" width="3" height="10"/><path d="M1274 150 L1274 49 L1312.0 15 L1350 49 L1350 150Z"/><rect x="1310" y="29" width="3" height="10"/><path d="M1352 150 L1352 62 Q1363.76 62 1378.88 48 L1378.88 28 L1394.0 16 L1409.12 28 L1409.12 48 Q1424.24 62 1436 62 L1436 150Z"/><rect x="1392" y="56" width="3" height="10"/><path d="M1438 150 L1438 56 L1448 56 L1448 44 L1459 44 L1459 32 L1479 32 L1479 44 L1490 44 L1490 56 L1500 56 L1500 150Z"/><rect x="1468" y="50" width="3" height="10"/></g><g><rect x="12" y="75" width="9" height="15" rx="1.5" class="dk"/><rect x="34" y="75" width="9" height="15" rx="1.5" class="lit"/><rect x="55" y="75" width="9" height="15" rx="1.5" class="dk"/><rect x="12" y="101" width="9" height="15" rx="1.5" class="lit"/><rect x="34" y="101" width="9" height="15" rx="1.5" class="dk"/><rect x="55" y="101" width="9" height="15" rx="1.5" class="dk"/><rect x="95" y="82" width="9" height="15" rx="1.5" class="lit"/><rect x="122" y="82" width="9" height="15" rx="1.5" class="dk"/><rect x="95" y="108" width="9" height="15" rx="1.5" class="lit"/><rect x="122" y="108" width="9" height="15" rx="1.5" class="dk"/><rect x="165" y="77" width="9" height="15" rx="1.5" class="dk"/><rect x="188" y="77" width="9" height="15" rx="1.5" class="dk"/><rect x="165" y="103" width="9" height="15" rx="1.5" class="dk"/><rect x="188" y="103" width="9" height="15" rx="1.5" class="lit"/><rect x="230" y="59" width="9" height="15" rx="1.5" class="lit"/><rect x="256" y="59" width="9" height="15" rx="1.5" class="lit"/><rect x="281" y="59" width="9" height="15" rx="1.5" class="dk"/><rect x="230" y="85" width="9" height="15" rx="1.5" class="lit"/><rect x="256" y="85" width="9" height="15" rx="1.5" class="dk"/><rect x="281" y="85" width="9" height="15" rx="1.5" class="dk"/><rect x="230" y="111" width="9" height="15" rx="1.5" class="dk"/><rect x="256" y="111" width="9" height="15" rx="1.5" class="dk"/><rect x="281" y="111" width="9" height="15" rx="1.5" class="dk"/><rect x="323" y="72" width="9" height="15" rx="1.5" class="dk"/><rect x="346" y="72" width="9" height="15" rx="1.5" class="dk"/><rect x="323" y="98" width="9" height="15" rx="1.5" class="lit"/><rect x="346" y="98" width="9" height="15" rx="1.5" class="lit"/><rect x="323" y="124" width="9" height="15" rx="1.5" class="lit"/><rect x="346" y="124" width="9" height="15" rx="1.5" class="dk"/><rect x="386" y="64" width="9" height="15" rx="1.5" class="dk"/><rect x="410" y="64" width="9" height="15" rx="1.5" class="dk"/><rect x="433" y="64" width="9" height="15" rx="1.5" class="dk"/><rect x="386" y="90" width="9" height="15" rx="1.5" class="lit"/><rect x="410" y="90" width="9" height="15" rx="1.5" class="lit"/><rect x="433" y="90" width="9" height="15" rx="1.5" class="dk"/><rect x="386" y="116" width="9" height="15" rx="1.5" class="lit"/><rect x="410" y="116" width="9" height="15" rx="1.5" class="lit"/><rect x="433" y="116" width="9" height="15" rx="1.5" class="dk"/><rect x="470" y="56" width="9" height="15" rx="1.5" class="lit"/><rect x="492" y="56" width="9" height="15" rx="1.5" class="dk"/><rect x="513" y="56" width="9" height="15" rx="1.5" class="lit"/><rect x="470" y="82" width="9" height="15" rx="1.5" class="dk"/><rect x="492" y="82" width="9" height="15" rx="1.5" class="dk"/><rect x="513" y="82" width="9" height="15" rx="1.5" class="lit"/><rect x="470" y="108" width="9" height="15" rx="1.5" class="dk"/><rect x="492" y="108" width="9" height="15" rx="1.5" class="lit"/><rect x="513" y="108" width="9" height="15" rx="1.5" class="dk"/><rect x="552" y="64" width="9" height="15" rx="1.5" class="dk"/><rect x="578" y="64" width="9" height="15" rx="1.5" class="dk"/><rect x="603" y="64" width="9" height="15" rx="1.5" class="dk"/><rect x="552" y="90" width="9" height="15" rx="1.5" class="dk"/><rect x="578" y="90" width="9" height="15" rx="1.5" class="lit"/><rect x="603" y="90" width="9" height="15" rx="1.5" class="lit"/><rect x="552" y="116" width="9" height="15" rx="1.5" class="lit"/><rect x="578" y="116" width="9" height="15" rx="1.5" class="dk"/><rect x="603" y="116" width="9" height="15" rx="1.5" class="lit"/><rect x="642" y="56" width="9" height="15" rx="1.5" class="lit"/><rect x="664" y="56" width="9" height="15" rx="1.5" class="dk"/><rect x="685" y="56" width="9" height="15" rx="1.5" class="dk"/><rect x="642" y="82" width="9" height="15" rx="1.5" class="lit"/><rect x="664" y="82" width="9" height="15" rx="1.5" class="dk"/><rect x="685" y="82" width="9" height="15" rx="1.5" class="lit"/><rect x="642" y="108" width="9" height="15" rx="1.5" class="lit"/><rect x="664" y="108" width="9" height="15" rx="1.5" class="lit"/><rect x="685" y="108" width="9" height="15" rx="1.5" class="dk"/><rect x="725" y="69" width="9" height="15" rx="1.5" class="dk"/><rect x="752" y="69" width="9" height="15" rx="1.5" class="dk"/><rect x="725" y="95" width="9" height="15" rx="1.5" class="dk"/><rect x="752" y="95" width="9" height="15" rx="1.5" class="lit"/><rect x="725" y="121" width="9" height="15" rx="1.5" class="dk"/><rect x="752" y="121" width="9" height="15" rx="1.5" class="lit"/><rect x="797" y="57" width="9" height="15" rx="1.5" class="dk"/><rect x="824" y="57" width="9" height="15" rx="1.5" class="lit"/><rect x="797" y="83" width="9" height="15" rx="1.5" class="dk"/><rect x="824" y="83" width="9" height="15" rx="1.5" class="dk"/><rect x="797" y="109" width="9" height="15" rx="1.5" class="dk"/><rect x="824" y="109" width="9" height="15" rx="1.5" class="dk"/><rect x="869" y="79" width="9" height="15" rx="1.5" class="lit"/><rect x="896" y="79" width="9" height="15" rx="1.5" class="lit"/><rect x="869" y="105" width="9" height="15" rx="1.5" class="lit"/><rect x="896" y="105" width="9" height="15" rx="1.5" class="dk"/><rect x="940" y="73" width="9" height="15" rx="1.5" class="lit"/><rect x="966" y="73" width="9" height="15" rx="1.5" class="lit"/><rect x="991" y="73" width="9" height="15" rx="1.5" class="dk"/><rect x="940" y="99" width="9" height="15" rx="1.5" class="dk"/><rect x="966" y="99" width="9" height="15" rx="1.5" class="dk"/><rect x="991" y="99" width="9" height="15" rx="1.5" class="dk"/><rect x="940" y="125" width="9" height="15" rx="1.5" class="dk"/><rect x="966" y="125" width="9" height="15" rx="1.5" class="dk"/><rect x="991" y="125" width="9" height="15" rx="1.5" class="dk"/><rect x="1033" y="55" width="9" height="15" rx="1.5" class="dk"/><rect x="1056" y="55" width="9" height="15" rx="1.5" class="dk"/><rect x="1033" y="81" width="9" height="15" rx="1.5" class="dk"/><rect x="1056" y="81" width="9" height="15" rx="1.5" class="dk"/><rect x="1033" y="107" width="9" height="15" rx="1.5" class="dk"/><rect x="1056" y="107" width="9" height="15" rx="1.5" class="dk"/><rect x="1097" y="54" width="9" height="15" rx="1.5" class="dk"/><rect x="1120" y="54" width="9" height="15" rx="1.5" class="lit"/><rect x="1097" y="80" width="9" height="15" rx="1.5" class="lit"/><rect x="1120" y="80" width="9" height="15" rx="1.5" class="lit"/><rect x="1097" y="106" width="9" height="15" rx="1.5" class="lit"/><rect x="1120" y="106" width="9" height="15" rx="1.5" class="dk"/><rect x="1161" y="78" width="9" height="15" rx="1.5" class="lit"/><rect x="1184" y="78" width="9" height="15" rx="1.5" class="lit"/><rect x="1161" y="104" width="9" height="15" rx="1.5" class="lit"/><rect x="1184" y="104" width="9" height="15" rx="1.5" class="dk"/><rect x="1225" y="80" width="9" height="15" rx="1.5" class="dk"/><rect x="1248" y="80" width="9" height="15" rx="1.5" class="dk"/><rect x="1225" y="106" width="9" height="15" rx="1.5" class="lit"/><rect x="1248" y="106" width="9" height="15" rx="1.5" class="lit"/><rect x="1286" y="61" width="9" height="15" rx="1.5" class="dk"/><rect x="1308" y="61" width="9" height="15" rx="1.5" class="lit"/><rect x="1329" y="61" width="9" height="15" rx="1.5" class="dk"/><rect x="1286" y="87" width="9" height="15" rx="1.5" class="dk"/><rect x="1308" y="87" width="9" height="15" rx="1.5" class="dk"/><rect x="1329" y="87" width="9" height="15" rx="1.5" class="lit"/><rect x="1286" y="113" width="9" height="15" rx="1.5" class="lit"/><rect x="1308" y="113" width="9" height="15" rx="1.5" class="dk"/><rect x="1329" y="113" width="9" height="15" rx="1.5" class="dk"/><rect x="1366" y="74" width="9" height="15" rx="1.5" class="dk"/><rect x="1390" y="74" width="9" height="15" rx="1.5" class="lit"/><rect x="1413" y="74" width="9" height="15" rx="1.5" class="dk"/><rect x="1366" y="100" width="9" height="15" rx="1.5" class="dk"/><rect x="1390" y="100" width="9" height="15" rx="1.5" class="dk"/><rect x="1413" y="100" width="9" height="15" rx="1.5" class="dk"/><rect x="1366" y="126" width="9" height="15" rx="1.5" class="dk"/><rect x="1390" y="126" width="9" height="15" rx="1.5" class="lit"/><rect x="1413" y="126" width="9" height="15" rx="1.5" class="dk"/><rect x="1453" y="68" width="9" height="15" rx="1.5" class="dk"/><rect x="1476" y="68" width="9" height="15" rx="1.5" class="dk"/><rect x="1453" y="94" width="9" height="15" rx="1.5" class="dk"/><rect x="1476" y="94" width="9" height="15" rx="1.5" class="lit"/><rect x="1453" y="120" width="9" height="15" rx="1.5" class="dk"/><rect x="1476" y="120" width="9" height="15" rx="1.5" class="dk"/></g></svg>
-  <svg class="mill" viewBox="0 0 320 120" aria-hidden="true"><g fill="#08328f" stroke="#4f9dff" stroke-width="1.4" stroke-linejoin="round">
-<path d="M0 120V96h20q30-26 60 0h22q30-26 60 0h22q30-26 60 0h20v24z" opacity=".9"/>
-<path d="M0 92h264v4H0z"/>
-<path d="M136 120l6-58h20l6 58z"/><path d="M138 62h28l-4-10h-20z"/><circle cx="152" cy="48" r="6"/>
-<rect x="150" y="104" width="6" height="16" rx="3" fill="#5fe3ff" opacity=".8"/>
-<g class="blades"><path d="M150 46V2h5v44zM154 46h44v5h-44zM150 50v44h5V50zM150 46h-44v5h44z"/>
-<path d="M155 4h9v38h-9zM160 46v9h38v-9zM150 92h-9V54h9zM146 51v-9h-38v9z" opacity=".75"/></g></g></svg>
+</section>
+
+<!-- EVENTS (replaces the skyline + windmill under the hero) -->
+<section class="smash-events" id="events" aria-labelledby="events-title">
+  <div class="wrap ev-panel">
+    <div class="ev-copy">
+      <span class="ev-kicker" data-i18n="events_kicker">Boek ons voor je feest</span>
+      <h2 class="ev-title" id="events-title" data-i18n="events_h">I Love Smash <em>Events</em></h2>
+      <p data-i18n="events_p">Een verjaardag, bedrijfsfeest of festival op de planning? Wij brengen onze smashburgers naar jouw event en bakken ze ter plekke, vers van de plaat.</p>
+      <a class="btn ev-btn" href="https://www.instagram.com/i_love_smash_burger/" target="_blank" rel="noopener"><span data-i18n="events_cta">Vraag naar de mogelijkheden</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="ev-media">
+      <div class="ev-video">
+        <video id="evVideo" controls playsinline preload="none" poster="assets/smash-events-video-cover.webp" width="576" height="1024" aria-label="I Love Smash Events video">
+          <source src="assets/smash-events.mp4" type="video/mp4">
+        </video>
+        <button class="ev-play" id="evPlay" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><span data-i18n="events_play">Bekijk de video</span></button>
+      </div>
+      <img class="ev-poster" src="assets/smash-events-poster.webp" width="960" height="1051" loading="lazy" decoding="async" alt="I Love Smash Burger Events poster">
+    </div>
+  </div>
 </section>
 
 <div class="marquee-clip"><div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div></div>
@@ -1162,7 +1216,7 @@ const T={
   zone_label:"Check je postcode",check:"Check",route:"Route naar afhaalpunt",zones_h:"Bezorgkosten",hours:"Openingstijden",addr:"Afhaaladres",
   free_from:"Gratis bezorging vanaf",min_order:"Minimum bestelbedrag",
   social_p:"Big flavour. Juicy bites. Tag ons in je smash-moment.",foot_p:"Street food concept uit Amsterdam. Smaak, kwaliteit en comfort food met een eigen twist.",
-  foot_nav:"Navigatie",vat:"Btw",demo:"Concept-website · demo",add:"Bestel",view_cart:"Bekijk mandje",
+  nav_events:"Events",delivery_soon:"Binnenkort ook thuisbezorgd",events_kicker:"Boek ons voor je feest",events_h:"I Love Smash <em>Events</em>",events_p:"Een verjaardag, bedrijfsfeest of festival op de planning? Wij brengen onze smashburgers naar jouw event en bakken ze ter plekke, vers van de plaat.",events_cta:"Vraag naar de mogelijkheden",events_play:"Bekijk de video",foot_nav:"Navigatie",vat:"Btw",demo:"Concept-website · demo",add:"Bestel",view_cart:"Bekijk mandje",
   open:"Nu open · tot 22:00",closed_later:"Gesloten · bestel vooruit vanaf 12:00",
   days:["Maandag","Dinsdag","Woensdag","Donderdag","Vrijdag","Zaterdag","Zondag"],
   quotes:["Krokant randje 🔥","Dubbel = beter","Signature sauce ♥","Kaas. Overal."],
@@ -1216,7 +1270,7 @@ const T={
   zone_label:"Check your postcode",check:"Check",route:"Directions to pickup",zones_h:"Delivery fees",hours:"Opening hours",addr:"Pickup address",
   free_from:"Free delivery from",min_order:"Minimum order",
   social_p:"Big flavour. Juicy bites. Tag us in your smash moment.",foot_p:"Street food concept from Amsterdam. Flavour, quality and comfort food with a twist.",
-  foot_nav:"Navigate",vat:"VAT",demo:"Concept website · demo",add:"Order",view_cart:"View cart",
+  nav_events:"Events",delivery_soon:"Home delivery coming soon",events_kicker:"Book us for your party",events_h:"I Love Smash <em>Events</em>",events_p:"Planning a birthday, company party or festival? We bring our smash burgers to your event and cook them on the spot, fresh off the griddle.",events_cta:"Ask about the options",events_play:"Watch the video",foot_nav:"Navigate",vat:"VAT",demo:"Concept website · demo",add:"Order",view_cart:"View cart",
   open:"Open now · until 22:00",closed_later:"Closed · pre-order from 12:00",
   days:["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
   quotes:["Crispy edges 🔥","Double = better","Signature sauce ♥","Cheese. Everywhere."],
@@ -1806,6 +1860,13 @@ document.querySelectorAll(".stand .ph").forEach(f=>{const open=()=>{const s=f.qu
 f.addEventListener("click",open);f.addEventListener("keydown",e=>{if(e.key==="Enter")open()})});
 const close=()=>{box.classList.remove("show");document.body.classList.remove("locked")};box.addEventListener("click",close);
 document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});})();
+</script>
+<script>
+(function(){const v=document.getElementById("evVideo"),b=document.getElementById("evPlay");if(!v||!b)return;const box=v.parentElement;
+v.controls=false; // big play button first; native controls appear once it plays
+b.addEventListener("click",()=>{box.classList.add("playing");v.controls=true;v.play().catch(()=>{box.classList.remove("playing");v.controls=false;});});
+v.addEventListener("play",()=>{box.classList.add("playing");v.controls=true;});
+v.addEventListener("ended",()=>{box.classList.remove("playing");v.controls=false;try{v.load();}catch(e){}});})();
 </script>
 </body>
 </html>
